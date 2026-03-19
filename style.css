@@ -1,0 +1,188 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #f8f8f8;
+    color: #333;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #000;
+    color: #fff;
+}
+
+.brand {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+nav ul li:hover {
+    color: #ff4d6d;
+}
+
+/* Hero Section */
+.Hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5));
+    background-image: url("hero.jpg");        
+    background-size: cover;
+    object-fit: cover;
+
+    background-position: center;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+
+.Hero h2 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.Hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.Hero button {
+    padding: 12px 30px;
+    border: none;
+    background-color: #ff4d6d;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.Hero button:hover {
+    background-color: #e63e5c;
+}
+
+/* Products Section */
+.Products {
+    padding: 50px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.Card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.Card:hover {
+    transform: translateY(-10px);
+}
+
+.Card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.Card h3 {
+    margin: 15px 0 5px;
+}
+
+.Card p {
+    color: #ff4d6d;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background: #000;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+
+    /* Header layout */
+    header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .brand {
+        margin-bottom: 10px;
+        font-size: 20px;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
+
+    /* Navbar as horizontal row */
+    nav ul {
+        display: flex;              /* horizontal row */
+        justify-content: center;    /* center under brand */
+        gap: 20px;                  /* spacing between items */
+        padding: 0;
+        margin: 0;
+    }
+
+    nav ul li {
+        list-style: none;
+        background: none;           /* no box */
+        padding: 0;                 /* remove padding */
+        color: #e8dbdb;
+        font-weight: 500;
+        cursor: pointer;
+    }
+
+    /* Hero */
+    .Hero {
+        height: auto;
+        padding: 20px 0px;
+        background-position: top;
+        background-repeat: no-repeat;
+    }
+
+    .Hero h2 {
+        font-size: 24px;
+    }
+
+    /* Products */
+    .Products {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+}
